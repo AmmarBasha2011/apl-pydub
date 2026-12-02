@@ -1,0 +1,20 @@
+{
+  "name": "pydub",
+  "package": "pydub",
+  "version": "1.0.0",
+  "title": "مكتبة pydub — معالجة ملفات الصوت للغة APL",
+  "description": "معالجة ملفات الصوت. كلمات عربية للغة APL تلف حزمة pydub.",
+  "entry": "pydub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydub"
+}
